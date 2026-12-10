@@ -21,9 +21,6 @@ gallery_initial_get:
   - image_path: https://res.cloudinary.com/uzoen9fy/image/upload/v1796865325/IMG_8493.heic
     url: https://res.cloudinary.com/uzoen9fy/image/upload/v1796865325/IMG_8493.heic
     title: "hand for scale"
-  - image_path: https://res.cloudinary.com/uzoen9fy/image/upload/v1796866405/Screenshot_2026-12-09_203148.png
-    url: https://res.cloudinary.com/uzoen9fy/image/upload/v1796866405/Screenshot_2026-12-09_203148.png
-    title: "model"
   - image_path: https://res.cloudinary.com/uzoen9fy/image/upload/v1796865323/IMG_8176.heic
     url: https://res.cloudinary.com/uzoen9fy/image/upload/v1796865323/IMG_8176.heic
     title: "in my room"
