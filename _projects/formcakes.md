@@ -49,7 +49,7 @@ gallery_3:
     alt: "benchy"
 ---
 
-I did this project with 2 of my friends, Vaughn Khouri and John Xu, for the Formlabs IAP Hackathon in January 2025. Our goal was to design and build an injection molding machine - but for pancakes. Completed in under 48 hours, our machine injected pancake batter in a Benchy mold, heated the mold, and automatically ejected the pancake Benchy onto a plate. 
+I did this project with 2 of my friends, Vaughn Khouri and John Xu, for the Formlabs IAP Hackathon in January 2026. Our goal was to design and build an injection molding machine - but for pancakes. Completed in under 48 hours, our machine injected pancake batter in a Benchy mold, heated the mold, and automatically ejected the pancake Benchy onto a plate. 
 
 I was responsible for the electronics and firmware development for this project.
 
@@ -63,13 +63,13 @@ Our microcontroller was a Raspberry Pi Pico 2W, running a state machine that han
 {% include gallery id="gallery_2" class="breakout gallery-equal" height="250px" shift="4vw" total_width="1000px"%}
 
 
-In the last 12 hours, we realized we could use an solenoid and compressed air to eject the pancake out the mold instead of ejection pins in a standard injection molding machine. It made for quite an exciting ending to our print :D
+In the last 12 hours, we realized we could use an solenoid and compressed air to eject the pancake out the mold instead of ejection pins in a standard injection molding machine. It made for quite an exciting ending to our process :D
 
 After just a bit of tuning with batter volume and heating time, we were able to get it working! At the end of the day, we were holding the world's first pancake Benchy.
 
 {% include gallery id="gallery_3" class="breakout gallery-equal" height="350px" shift="4vw" total_width="1000px"%}
 
-Witness our live reactions to the first successful print!:
+Witness our live reactions to the first successful mold!:
 
 <figure style="max-width: 800px; margin: 2em auto;">
   <video controls preload="metadata" playsinline
