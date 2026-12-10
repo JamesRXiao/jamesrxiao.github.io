@@ -1,8 +1,8 @@
 ---
 title: "obligatory canonical website first meta blog"
 thumbnail: /assets/images/blogs/canonical_first_meta_blog/cover.jpg   # optional: small image in the list
-# thumbnail_width: 150px      # optional: override the thumbnail size for this post
-# thumbnail_height: 100px
+thumbnail_width: 225px      # optional: override the thumbnail size for this post
+thumbnail_height: 150px
 ---
 
 Welcome!!
