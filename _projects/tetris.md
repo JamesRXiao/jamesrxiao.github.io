@@ -172,6 +172,7 @@ Our installation runs on 153 independent, fully custom, radio-controlled modules
 - An MCU board responsible for control, radio, temperature sensing, and NFC
 - A linear lens which casts the light onto the face of each window, and a glass plate on top
 - A snooze button so researchers working late in the building can temporarily shut off their window's pixel
+
 Each module plugs into a standard outlet in every room. The modules all talk to a base station over encrypted 915MHz radio, where they receive color commands and reply with diagnostic data.
 
 <figure style="max-width: 500px; margin: 2em auto;">
